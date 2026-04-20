@@ -1,1 +1,1 @@
-Welcome to the releasaurus wiki!
+https://deepwiki.com/robgonnella/releasaurus
